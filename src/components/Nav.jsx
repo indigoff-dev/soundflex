@@ -33,7 +33,7 @@ export default function Nav() {
       <div className={`nav__drawer ${open ? 'nav__drawer--open' : ''}`}>
         <Link to="/" onClick={close}>Home</Link>
         <Link to="/applications" onClick={close}>Applications</Link>
-        <a href="#colors" onClick={close}>Colors</a>
+        <Link to="/colors" onClick={close}>Colors</Link>
         <Link to="/specs" onClick={close}>Specs</Link>
         <Link to="/contact" className="nav__drawer-cta label" onClick={close}>Contact</Link>
       </div>
