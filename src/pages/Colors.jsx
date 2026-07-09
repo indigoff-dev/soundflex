@@ -49,7 +49,7 @@ const palette = [
     colors: [
       { name: 'Blush',      img: c7  },
       { name: 'Peach',      img: c3  },
-      { name: 'Mocha',      img: c8  },
+      { name: 'Moca',       img: c8  },
       { name: 'Mustard',    img: c18 },
       { name: 'Tangerine',  img: c21 },
     ],
@@ -73,7 +73,7 @@ const palette = [
     colors: [
       { name: 'Dusty Rose', img: c1  },
       { name: 'Lilac',      img: c2  },
-      { name: 'Fuchsia',    img: c14 },
+      { name: 'Fucsia',     img: c14 },
       { name: 'Coral',      img: c9  },
       { name: 'Lime',       img: c11 },
       { name: 'Indigo',     img: c20 },
